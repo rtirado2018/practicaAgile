@@ -1,0 +1,48 @@
+HISTÒRIA D'USUARI:
+
+
+    Com a usuari d'una botiga online, vull poder registrar-me amb el meu correu electrònic i contrasenya per crear un compte.
+
+
+1.CRITERIS D'ACCEPTACIÓ:
+    -Haig de poder entrar un correu electrònic i una contrassenya.
+    -El correu electrònic no s'ha de trobar ja a la base de dades.
+    -El correu electrònic ha de tenir format vàlid.
+    -La contrassenya ha de tenir mínim 8 caracters.
+    -La contrasenya s'ha de repetir.
+    -El formulari ha d'indicar i concretar error en cas de que el valor d'un camp sigui incorrecte.
+    -El botó de Submit nomès estarà disponible al estar tots els camps del formulari correctament omplerts.
+    -L'usuari ha de poder desistir de registrar-se en qualsevol moment.
+    -En cas d'error de connexió, s'ha de notificar.
+
+
+2. TASQUES TÈCNIQUES: (Basat en formularis de Fonaments 2025 (JS))
+    -Crear la classe Usuari amb atributs mail i contrassenya.
+    -Crear uN arxiu BDD que simuli una base de dades fictícia.
+    -Crear html i establir formulari amb camps: correu electrònic, constrassenya, confirmació de contrassenya i botò submit i un div per a resposta.
+    -Crear enllaç a main.js, a la Usuari.js i a a BDD.js.
+    -Crea main.js i definir funció de registre.
+    -Afegir a index.html un enllaç a Validates.js
+    -Crear Validates.js i establir les validacions d'errors del formulari.
+    -Afegir sistema de validacions a la funció de registre de main.js.
+    -Crea un enllaç CSS a index.html
+    -Crear un arxiu CSS i donar estil.
+
+
+3.  TAULER KANBAN
+
+        TO DO                                                                           DOING                                                   DONE
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        -Crear Validates.js i establir les validacions d'errors del formulari.          -Afegir a index.html un enllaç a Validates.js           -Crear la classe Usuari amb atributs mail i contrassenya.
+        -Afegir sistema de validacions a la funció de registre de main.js.                                                                      -Crear uN arxiu BDD que simuli una base de dades fictícia.
+        -Crea un enllaç CSS a index.html.                                                                                                       -Crear html i establir formulari..
+        -Crear un arxiu CSS i donar estil.                                                                                                      -Crear enllaç a main.js, a la Usuari.js i a a BDD.js.
+                                                                                                                                                -Crea main.js i definir funció de registre.
+
+
+4. MoSCoW
+
+    Must Have: Formulari que registri usuaris amb email i contrassenya a la BDD-------Estil bàsic-----Validació mail: No repetit a la BDD i format vàlid.
+    Should Have: Confirmació de la contrassenya.
+    Could Have: Fortalessa de la contrassenya. No acceptar amb menys de 8 caràcters----Estil millorat
+    Won't have: Obligatòria contrassenya a mínim 8 caracters, mínim un digit, mínim una majúscula.

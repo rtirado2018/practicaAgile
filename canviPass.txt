@@ -1,0 +1,44 @@
+HISTÒRIA D'USUARI:
+
+
+    Com a usuari d'una botiga online, vull poder canviar la meva contrassenya de forma segura..
+
+
+1.CRITERIS D'ACCEPTACIÓ:
+    -Haig de poder canviar fàcilment la meva contrassenya.
+    -Ha de ser un mètode segur, no ha de ser fàcil per a cap altre usuari.
+    -Vull poder canviar-la fins i tot havent-la oblidat.
+
+
+2. TASQUES TÈCNIQUES: (No tinc massa idea de seguretat però bueno...)
+
+    -Afegir al formulari l'opció per a canvi de contrassenya.
+    -Demanar la contrassenya actual per a fer el canvi de forma ràpida.
+    -La nova contrassenya tè els mateixos requisits.
+    -Crear una funció al main.js per a canvi de contrassenya.
+    -Si no està implementat, afegir un setter de la contrassenya a la classe Usuari.
+    -Afegir al formulari l'opció "He oblidat la contrassenya".
+    -La opció de oblit de contrassenya permet canviar-la, no dona la original, a més requereix codi de seguretat.
+    -El codi de seguretat va via SMS, pero tant, es requereix un camp per al número de telèfon. Aquesta dada no s'ha de guardar.
+    -Establir un sistema de generació de codis de recuperació.
+    -Establir un sistema que envii per SMS el codi al nº de movil seleccionat i esborri de sí mateix tant el codi com el número de telèfon un cop enviat el codi.
+    -De nou, establir la nova contrassenya funciona igual que les altres vegades, mateix sistema.
+
+
+3.  TAULER KANBAN
+
+        TO DO                                                                           DOING                                                           DONE
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+           -Si no està implementat, afegir un setter de la (...)                       -Crear una funció al main.js per a canvi de contrassenya.        -Afegir al formulari l'opció per a canvi de contrassenya.
+           -Afegir al formulari l'opció "He oblidat la contrassenya".                                                                                   -Demanar la contrassenya actual per a fer el canvi de forma ràpida.
+           -La opció de oblit de contrassenya permet canviar-la, (...)                                                                                  -La nova contrassenya tè els mateixos requisits.
+            -Establir un sistema de generació de codis de recuperació.
+            -Establir un sistema que envii per SMS el codi al nº de movil (...)
+            -De nou, establir la nova contrassenya funciona igual que (...)
+
+4. MoSCoW
+
+    Must Have: Canviar la contrassenya.
+    Should Have: Recuperació de contrassenya.
+    Could Have: Establir un sistema de seguretat vía SMS.
+    Won't have: ---
