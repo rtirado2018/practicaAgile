@@ -42,7 +42,7 @@ HISTÒRIA D'USUARI:
 
 4. MoSCoW
 
-    Must Have: Formulari que registri usuaris amb email i contrassenya a la BDD-------Estil bàsic-----Validació mail: No repetit a la BDD i format vàlid.
+    Must Have: Formulari que registri usuaris amb email i contrassenya a la BDD-----Validació mail: No repetit a la BDD i format vàlid.
     Should Have: Confirmació de la contrassenya.
-    Could Have: Fortalessa de la contrassenya. No acceptar amb menys de 8 caràcters----Estil millorat
+    Could Have: Fortalessa de la contrassenya. No acceptar amb menys de 8 caràcters----Estil CSS
     Won't have: Obligatòria contrassenya a mínim 8 caracters, mínim un digit, mínim una majúscula.
