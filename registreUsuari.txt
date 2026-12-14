@@ -34,15 +34,28 @@ HISTÒRIA D'USUARI:
         TO DO                                                                           DOING                                                   DONE
         --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
         -Crear Validates.js i establir les validacions d'errors del formulari.          -Afegir a index.html un enllaç a Validates.js           -Crear la classe Usuari amb atributs mail i contrassenya.
-        -Afegir sistema de validacions a la funció de registre de main.js.                                                                      -Crear uN arxiu BDD que simuli una base de dades fictícia.
-        -Crea un enllaç CSS a index.html.                                                                                                       -Crear html i establir formulari..
+        -Afegir sistema de validacions a la funció de registre de main.js.                                                                      -Crear un arxiu BDD que simuli una base de dades fictícia.
+        -Crea un enllaç CSS a index.html.                                                                                                       -Crear html i establir formulari.
         -Crear un arxiu CSS i donar estil.                                                                                                      -Crear enllaç a main.js, a la Usuari.js i a a BDD.js.
                                                                                                                                                 -Crea main.js i definir funció de registre.
 
 
 4. MoSCoW
 
-    Must Have: Formulari que registri usuaris amb email i contrassenya a la BDD-----Validació mail: No repetit a la BDD i format vàlid.
-    Should Have: Confirmació de la contrassenya.
-    Could Have: Fortalessa de la contrassenya. No acceptar amb menys de 8 caràcters----Estil CSS
-    Won't have: Obligatòria contrassenya a mínim 8 caracters, mínim un digit, mínim una majúscula.
+    Must Have: (primer de tot estableixo la base)
+        -Crear la classe Usuari amb atributs mail i contrassenya.
+        -Crear html i establir formulari.
+        -Crear un arxiu BDD que simuli una base de dades fictícia.
+        -Crear enllaç a main.js, a la Usuari.js i a a BDD.js.
+
+    Should Have: (les validacuions són molt importants, però s'han d'aplicar sobre una base sòlida)
+        -Afegir a index.html un enllaç a Validates.js
+        -Crear Validates.js i establir les validacions d'errors del formulari.
+        -Afegir sistema de validacions a la funció de registre de main.js.
+
+    Could Have: (un cop tenim una base ben funcional, toca afegir l'estil)
+        -Crear un arxiu CSS i donar estil.
+        -Crear un arxiu CSS i donar estil.
+
+    Won't have: (res és tan poc important en aquest petit projecte)
+    ------
